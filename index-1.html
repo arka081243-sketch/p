@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NiniWebsite - Jasa Pembuatan Website</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f5f7fb;
+}
+
+header{
+background:#2b7cff;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.hero{
+text-align:center;
+padding:60px 20px;
+background:white;
+}
+
+.hero h1{
+font-size:36px;
+}
+
+.hero p{
+font-size:18px;
+color:#555;
+}
+
+.cta{
+margin-top:20px;
+}
+
+.cta button{
+background:#25D366;
+border:none;
+padding:15px 25px;
+font-size:18px;
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
+
+.features{
+padding:40px 20px;
+text-align:center;
+}
+
+.features h2{
+margin-bottom:30px;
+}
+
+.feature-box{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.feature{
+background:white;
+padding:20px;
+width:220px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.pricing{
+padding:50px 20px;
+background:#ffffff;
+text-align:center;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.card{
+background:#f9f9f9;
+padding:25px;
+width:250px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.price{
+font-size:24px;
+color:#e63946;
+margin:15px 0;
+}
+
+.card button{
+background:#25D366;
+border:none;
+padding:10px 20px;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>NiniWebsite</h2>
+<p>Jasa Pembuatan Website Terjangkau</p>
+</header>
+
+<section class="hero">
+
+<h1>Buat Website Profesional Untuk Bisnis Anda</h1>
+
+<p>Kami membantu UMKM, bisnis online, dan personal brand memiliki website modern.</p>
+
+<div class="cta">
+<button onclick="order('Konsultasi Website')">Konsultasi via WhatsApp</button>
+</div>
+
+</section>
+
+<section class="features">
+
+<h2>Kenapa Pilih NiniWebsite?</h2>
+
+<div class="feature-box">
+
+<div class="feature">
+<h3>Harga Terjangkau</h3>
+<p>Cocok untuk UMKM dan bisnis baru</p>
+</div>
+
+<div class="feature">
+<h3>Desain Modern</h3>
+<p>Tampilan profesional dan menarik</p>
+</div>
+
+<div class="feature">
+<h3>Mobile Friendly</h3>
+<p>Website otomatis cocok di HP</p>
+</div>
+
+<div class="feature">
+<h3>Support WhatsApp</h3>
+<p>Customer bisa langsung chat</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="pricing">
+
+<h2>Paket Harga</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Paket Basic</h3>
+<p>1 Halaman Website</p>
+<p>Desain Simple</p>
+<p class="price">Rp35.000</p>
+<button onclick="order('Paket Basic Rp35.000')">Pesan</button>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 NiniWebsite</p>
+<p>Jasa Pembuatan Website Murah & Profesional</p>
+
+</footer>
+
+<script>
+
+function order(paket){
+
+let phone = "6281234567890"; // ganti nomor WhatsApp kamu
+
+let message = "Halo NiniWebsite, saya ingin memesan " + paket;
+
+let url = "https://wa.me/"+phone+"?text="+encodeURIComponent(message);
+
+window.open(url,"_blank");
+
+}
+
+</script>
+
+</body>
+</html>
